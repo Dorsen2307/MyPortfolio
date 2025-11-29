@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<title>Моя визитка</title>
+</head>
+<body>
+	<header class="performance container">
+		<div class="performance__photo"></div>
+
+		<div class="performance__info">
+			<h1 class="hello">
+				<span id="text-hello"></span>
+			</h1>
+			<p class="name">
+				<span id="text-name"></span>
+			</p>
+			<div class="blocks-code">
+				<div class="block-code">
+					<p class="comment">// Моё представление</p>
+					<p class="dict-name">Name {</p>
+					<p class="dict-key">First name: <span class="dict-value">"Дорошенко"</span>;</p>
+					<p class="dict-key">Last name: <span class="dict-value">"Сергей"</span>;</p>
+					<p class="dict-name">}</p>
+				</div>
+
+				<div class="block-code">
+					<p class="dict-name">What I Do {</p>
+					<p class="dict-key">Profession: <span class="dict-value">"Разработчик"</span>;</p>
+					<p class="dict-key">
+						Stack:
+						<span class="dict-name">[</span>
+						<a href="#" class="dict-value tech-link" data-tooltip="Структура веб-страниц">"HTML"</a>,
+						<a href="#" class="dict-value tech-link" data-tooltip="Стилизация интерфейса">"CSS"</a>,
+						<a href="#" class="dict-value tech-link" data-tooltip="Бэкенд и автоматизация">"Python"</a>,
+						<a href="#" class="dict-value tech-link" data-tooltip="Интерактивность и динамика">"JS"</a>
+						<span class="dict-name">]</span>;
+					</p>
+					<p class="dict-name">}</p>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<main class="container">
+		<section class="works">
+			<h2 class="works__title">#Pet Projects</h2>
+			<p class="works__description">Здесь несколько слов о моих проектах</p>
+
+			<div class="block-works-list slider">
+				<div class="block-work">
+					<img
+						src="./images/restoapp.webp"
+						alt="Представление верстки страницы RestoApp"
+						class="work__img"
+						draggable="false"
+					>
+					<a href="https://dorsen2307.github.io/Restoapp/" class="work__link" target="_blank"></a>
+				</div>
+
+				<div class="block-work">
+					<img
+						src="./images/roomtibet.webp"
+						alt="Представление верстки страницы Room Tibet"
+						class="work__img"
+						draggable="false"
+					>
+					<a href="https://dorsen2307.github.io/RoomTibet/" class="work__link" target="_blank"></a>
+				</div>
+
+				<div class="block-work">
+					<img
+						src="./images/roomtibet.webp"
+						alt="Представление верстки страницы Room Tibet"
+						class="work__img"
+						draggable="false"
+					>
+					<a href="" class="work__link" target="_blank"></a>
+				</div>
+
+				<div class="block-work">
+					<img
+						src="./images/roomtibet.webp"
+						alt="Представление верстки страницы Room Tibet"
+						class="work__img"
+						draggable="false"
+					>
+					<a href="" class="work__link" target="_blank"></a>
+				</div>
+
+				<div class="block-work">
+					<img
+						src="./images/roomtibet.webp"
+						alt="Представление верстки страницы Room Tibet"
+						class="work__img"
+						draggable="false"
+					>
+					<a href="" class="work__link" target="_blank"></a>
+				</div>
+			</div>
+		</section>
+	</main>
+
+</body>
+<script src="./script.js"></script>
+</html>
